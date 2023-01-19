@@ -52,8 +52,10 @@ An fsync-enabled Kernel can help improve smoothness while shaders are being comp
 
 Depending on your system hardware, a larger swap file may be needed. For systems with 16gb RAM, we recommend at least a 16gb swap file. Less swap space may be needed for systems with 32gb or more of RAM.
 
-## CPU Governor
+## Changing CPU scaling behavior via the Linux kernel and System Management BIOS
 
-In some hardware configurations, Intel laptop CPU's under `Performance` or `Balanced` modes may try to boost to the highest frequency for short bursts of performance, followed by a lower frequency to cool off. This may result in unstable FPS.
+To achieve a more stable framerate in Star Citizen, ideally you will want a stable CPU frequency. There are [several schedulers](https://www.kernel.org/doc/Documentation/cpu-freq/governors.txt) provided by the Linux kernel. Start with the `Performance` scheduler to hint that the CPU should always run at the maximum frequency before trying the demand-based schedulers.
 
-In addition, configuring the CPU governor at the OS/kernel kernel level may not be enough and may be overridden by BIOS settings. In this scenario, some Penguins have found that changing the Thermal Mode in their BIOS to `Cool Bottom` maintained a more stable CPU frequency.
+We have discovered that Dell laptops with Intel CPUs (and possibly other mobile hardware configurations) may have other factors that influence CPU frequency scaling. In situations where one of these laptops is either thermal-limited or power-limited, the CPU and GPU will set the maximum frequency and then fall to a low frequency (ie. 800 MHz) when it hits the limit. You can try to configure these settings in the BIOS or via [SMBIOS](https://www.dmtf.org/standards/smbios). On Ubuntu distributions, this utility is provided by the `smbios-utils` package.
+
+If changing the kernel scheduler between `Performance` and the various demand-based schedulers doesn't affect CPU frequency scaling, try setting the SMBIOS thermal mode to `cool-bottom`. This mode behaves similarly to the `Conservative` kernel governor, gradually incrementing/decrementing the CPU frequency to stabilize the framerate. Using the SMBIOS utility on Ubuntu, the command is `sudo smbios-thermal-ctl --set-thermal-mode=cool-bottom`

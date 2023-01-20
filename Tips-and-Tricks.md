@@ -42,6 +42,12 @@ https://github.com/beniwtv/evdev-spoof-device
 
 > Also consider having the quirk added to systemd by following https://github.com/systemd/systemd/blob/main/hwdb.d/60-input-id.hwdb.
 
+## Easy Anti-Cheat Workaround
+If you prefer not to apply the system-level hosts file workaround, a json file can be modified each time the game starts:
+* In Lutris, navigate to `Right click the game->Configure->System Options->Pre-launch script`
+* Add the following, adjusting the path to match your installation: `/usr/bin/sh -c "sed -i 's|\"productid\":.*|\"productid\": \"linux-user\",|' '/path/to/your/wineprefix/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json'"`
+* Enable `Wait for pre-launch script completion`
+
 ## Suggestions for a good gaming experience
 https://robertsspaceindustries.com/spectrum/community/LUG/forum/149/thread/information-how-to-get-a-good-experience-with-star
 > Join the org to access Spectrum links: https://robertsspaceindustries.com/orgs/LUG

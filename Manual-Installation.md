@@ -64,5 +64,9 @@ https://www.linuxuprising.com/2019/09/how-to-install-wine-staging-development.ht
 
 ## EAC Workaround
 
+Hosts method:
 * Add the following line to your `/etc/hosts` file:
 `127.0.0.1 modules-cdn.eac-prod.on.epicgames.com #Star Citizen EAC workaround`
+
+json method:
+* Edit `$WINEPREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json` and modify the value of `productid`

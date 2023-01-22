@@ -1,6 +1,7 @@
 ## Prerequisites
 1. Install wine-staging (or just the dependencies) on your system following this guide: https://www.gloriouseggroll.tv/how-to-get-out-of-wine-dependency-hell/
 2. Install Lutris **v0.5.10.1** or newer: https://lutris.net/downloads/
+3. In Lutris' `Preferences->Global options`, set `Prefer system libraries` to `Off`. After installation is successful, this may be reset and configured on a per-game basis if desired
 
 ## Installation Steps
 1. Download our LUG Helper from: https://github.com/starcitizen-lug/lug-helper (distro packages listed [here](https://github.com/starcitizen-lug/lug-helper#installation))
@@ -11,7 +12,7 @@
 6. In the LUG Helper, select `Manage Lutris Runners`, and install the latest runner from GloriousEggroll (or ask us on our [social channels](https://github.com/starcitizen-lug/information-howtos#socials) which runner is currently recommended)
 7. Configure Lutris to use the installed runner. `Right click the game->Configure->Runner Options->Wine version`
 8. In the LUG Helper, select `Manage DXVK Versions`. **AMD:** Install the latest dxvk from Sporif Async. Follow the instructions [on our wiki](https://github.com/starcitizen-lug/information-howtos/wiki/Performance-Tuning#dxvk-async) to enable it in Lutris. **Nvidia:** Install the latest dxvk from gnusenpai
-9. Under `System options`, make sure `Prefer system libraries` is `Off`. Only if you have no sound in-game, turn this to `On`
+9. In Lutris, make sure `Prefer system libraries` is `Off` either globally or just for Star Citizen. Only if you have no sound in-game, turn this to `On`
 10. Check our [latest news](https://github.com/starcitizen-lug/information-howtos/wiki#news) for important Nvidia gpu driver issues, necessary workarounds, and currently recommended runner/DXVK versions
 11. Run the launcher again and start the game. See you in the 'verse!
 

@@ -21,7 +21,7 @@ This wiki is a collection of information on how to run Star Citizen on Linux, as
 > https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/upcoming-launcher-update-for-linux-users/5693728  
 > All Penguins must configure the following:
 > - `Right click the game->Configure->Game options` add `--no-sandbox` to the Arguments
-> - In `System options`, make sure Advanced options is enabled then enable `CLI mode`
+> - In `System options`, make sure Advanced options is on then enable `CLI mode`
 
 > (Jan 22, 2023) Some Penguins are reporting hangs during installation. In Lutris, setting `Prefer system libraries` to `Off` globally before installation fixes the problem. After installation, this can be reset and configured only for Star Citizen if desired.
 

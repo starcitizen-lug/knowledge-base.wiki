@@ -17,6 +17,10 @@ This wiki is a collection of information on how to run Star Citizen on Linux, as
 
 ## News
 
+> (Jan 24, 2023) RSI Launcher v1.6.2 needs special configuration in Lutris. All Penguins must configure the following:
+> - `Right click the game->Configure->Game options` add `--no-sandbox` to the Arguments
+> - In `System options`, make sure Advanced options is enabled then enable `CLI mode`
+
 > (Jan 22, 2023) Some Penguins are reporting hangs during installation. In Lutris, setting `Prefer system libraries` to `Off` globally before installation fixes the problem. After installation, this can be reset and configured only for Star Citizen if desired.
 
 > (Dec 23, 2022) 3.18 PTU may cause mouse issues for some people using Wayland. Using Gamescope with the game is a workaround, and can be easily enabled through Lutris or manually.

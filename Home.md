@@ -19,7 +19,7 @@ This wiki is a collection of information on how to run Star Citizen on Linux, as
 
 > (Jan 24, 2023) RSI Launcher v1.6.2 needs special configuration in Lutris.  
 > https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/upcoming-launcher-update-for-linux-users/5693728  
-> All Penguins must configure the following:
+> **After the launcher updates,** all Penguins must configure the following:
 > - `Right click the game->Configure->Game options` add `--no-sandbox` to the Arguments
 > - In `System options`, make sure Advanced options is on then enable `CLI mode`
 

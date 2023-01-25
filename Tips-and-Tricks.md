@@ -2,9 +2,31 @@
 In the Lutris `Runner options` tab, enable `AMD FidelityFX Super Resolution` or set the environment variable `WINE_FULLSCREEN_FSR=1`. Then, in the Star Citizen graphics settings, set the game to fullscreen and your desired resolution and it will be FSR scaled up. We recommend restarting the game after changing its resolution for better performance.
 
 ## Head tracking using Opentrack
-At the moment, the simplest method to use Opentrack with Star Citizen is to install the Windows version of Opentrack within Lutris
-- Configure it to run from the same wine prefix as Star Citizen
-- Select "Freetrack 2.0 enhanced" as the output
+At the moment, the simplest method to use Opentrack with Star Citizen is to install the Windows version of Opentrack within Lutris then select "Freetrack 2.0 enhanced" as the output. Save the following to a .yml file and use the Lutris option `Install from a local install script`
+
+**Important**: Make sure `game_slug` matches your Star Citizen install in Lutris. `Right click the game->Configure` and look at the `Identifier` field.
+```
+name: "Opentrack for Star Citizen"
+game_slug: star-citizen
+version: Opentrack v2022.3.2
+slug: star-citizen
+description: "Opentrack for Star Citizen"
+runner: wine
+script:
+  requires: star-citizen
+  files:
+    - opentrack-setup: https://github.com/opentrack/opentrack/releases/download/opentrack-2022.3.2/opentrack-2022.3.2-win32-setup.exe
+  installer:
+    - task:
+        description: Installing Opentrack...
+        executable: opentrack-setup
+        name: wineexec
+        prefix: $GAMEDIR
+
+  game:
+    exe: drive_c/Program Files (x86)/opentrack/opentrack.exe
+    prefix: $GAMEDIR
+```
 
 ## Automatically Disable/Re-Enable Mouse Acceleration
 Lutris can automatically toggle on/off a flat mouse acceleration profile with the following configuration

@@ -67,7 +67,7 @@ https://github.com/beniwtv/evdev-spoof-device
 ## Easy Anti-Cheat Workaround
 If you prefer not to apply the system-level hosts file workaround from our Helper, a json file can be modified each time the game starts:
 * In Lutris, navigate to `Right click the game->Configure->System Options->Pre-launch script`
-* Add the following, adjusting the path to match your installation: `/usr/bin/sh -c "sed -i 's|\"productid\":.*|\"productid\": \"linux-user\",|' '/path/to/your/wineprefix/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json'"`
+* Add the following, adjusting the path to match your installation: `/usr/bin/sh -c "sed -i 's|\"productid\":.*|\"productid\": \"linux-user\",|' '/PATH/TO/YOUR/WINE/PREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json'"`
 * Enable `Wait for pre-launch script completion`
 
 ## Suggestions for a good gaming experience

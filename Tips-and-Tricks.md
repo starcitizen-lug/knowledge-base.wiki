@@ -92,6 +92,8 @@ _/etc/hosts method:_
 _json config method:_
 
 * Edit `$WINEPREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json` and modify the value of `productid`, `sandboxid`, `clientid`, or `deploymentid` to any invalid string, ie `linux-user`.
+* Delete the following directory:
+`$WINEPREFIX/drive_c/users/$USER/AppData/Roaming/EasyAntiCheat`
 
 
 ## Suggestions for a good gaming experience

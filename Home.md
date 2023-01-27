@@ -35,9 +35,6 @@ This wiki is a collection of information on how to run Star Citizen on Linux, as
 > (Jan 22, 2023) **Game install hangs**
 > - Some Penguins are reporting hangs during installation. In Lutris, setting `Prefer system libraries` to `Off` globally before installation fixes the problem. After installation, this can be reset and configured only for Star Citizen if desired.
 
-> (Oct 17, 2022) **Black/transparent window after launching**
-> - DXVK v1.10.2/v1.10.3 may cause a black or transparent screen after launching the game depending on your hardware. If you experience this, try a different DXVK version.
-
 > (Oct 14, 2022) **No sound in game**
 > - Penguins on rolling release distributions (ie. Arch, Manjaro) are reporting issues with no sound in-game. The solution is to set `Prefer System Libraries` in Lutris to `ON`.
 

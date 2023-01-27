@@ -30,7 +30,7 @@ This wiki is a collection of information on how to run Star Citizen on Linux, as
 > (Dec 23, 2022) **3.18 PTU**  
 > - The 3.18 update may cause mouse issues for some people using Wayland. Using Gamescope with the game is a workaround, and can be easily enabled through Lutris or manually.
 
-**General Issues**
+**General News**
 
 > (Jan 22, 2023) **Game install hangs**
 > - Some Penguins are reporting hangs during installation. In Lutris, setting `Prefer system libraries` to `Off` globally before installation fixes the problem. After installation, this can be reset and configured only for Star Citizen if desired.
@@ -41,7 +41,7 @@ This wiki is a collection of information on how to run Star Citizen on Linux, as
 > (Oct 14, 2022) **No sound in game**
 > - Penguins on rolling release distributions (ie. Arch, Manjaro) are reporting issues with no sound in-game. The solution is to set `Prefer System Libraries` in Lutris to `ON`.
 
-**Nvidia Issues**
+**Nvidia News**
 
 > (Nov 17, 2022) **DXVK 2.0**
 > - DXVK 2.0 changes the way shaders are handled on some Nvidia cards and may provide better performance than async (see the [release notes](https://github.com/doitsujin/dxvk/releases/tag/v2.0)). If you have worse performance on 2.0, remove the the `DXVK_ASYNC=1` environment variable.

@@ -65,10 +65,32 @@ https://github.com/beniwtv/evdev-spoof-device
 > Also consider having the quirk added to systemd by following https://github.com/systemd/systemd/blob/main/hwdb.d/60-input-id.hwdb.
 
 ## Easy Anti-Cheat Workaround
-If you prefer not to apply the system-level hosts file workaround from our Helper, a json file can be modified each time the game starts:
+**Automatic Configuration**
+
+_/etc/hosts method:_
+
+This applies the workaround globally at the system level by modifying /etc/hosts
+* Launch the [LUG Helper](https://github.com/starcitizen-lug/lug-helper) and select `Deploy Easy Anti-cheat Workaround`
+
+_json config method:_
+
+If you prefer not to apply the workaround globally, a json file can be modified each time the game starts:
 * In Lutris, navigate to `Right click the game->Configure->System Options->Pre-launch script`
 * Add the following, adjusting the path to match your installation: `/usr/bin/sh -c "sed -i 's|\"productid\":.*|\"productid\": \"linux-user\",|' '/PATH/TO/YOUR/WINE/PREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json'"`
 * Enable `Wait for pre-launch script completion`
+* Additional pre-launch script commands can be run using the following format: `/usr/bin/sh -c "command1; command2; etc"`
+
+**Manual Configuration**
+
+_/etc/hosts method:_
+
+* Add the following line to your `/etc/hosts` file:
+`127.0.0.1 modules-cdn.eac-prod.on.epicgames.com #Star Citizen EAC workaround`
+
+_json config method:_
+
+* Edit `$WINEPREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json` and modify the value of `productid`, `sandboxid`, `clientid`, or `deploymentid` to any invalid string, ie `linux-user`.
+
 
 ## Suggestions for a good gaming experience
 https://robertsspaceindustries.com/spectrum/community/LUG/forum/149/thread/information-how-to-get-a-good-experience-with-star

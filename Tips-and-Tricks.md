@@ -86,6 +86,8 @@ _/etc/hosts method:_
 
 * Add the following line to your `/etc/hosts` file:
 `127.0.0.1 modules-cdn.eac-prod.on.epicgames.com #Star Citizen EAC workaround`
+* Delete the following directory:
+`$WINEPREFIX/drive_c/users/$USER/AppData/Roaming/EasyAntiCheat`
 
 _json config method:_
 

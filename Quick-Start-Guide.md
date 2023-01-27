@@ -13,14 +13,14 @@
 7. Configure Lutris to use the installed runner. `Right click the game->Configure->Runner Options->Wine version`
 8. In the LUG Helper, select `Manage DXVK Versions`. **AMD:** Install the latest dxvk from Sporif Async. Follow the instructions [on our wiki](https://github.com/starcitizen-lug/information-howtos/wiki/Performance-Tuning#dxvk-async) to enable it in Lutris. **Nvidia:** Install the latest dxvk from gnusenpai
 9. In Lutris, make sure `Prefer system libraries` is `Off` either globally or just for Star Citizen. Only if you have no sound in-game, turn this to `On`
-10. Check our [latest news](https://github.com/starcitizen-lug/information-howtos/wiki#news) for important updates. Especially Nvidia gpu driver issues, necessary workarounds, and currently recommended runner/DXVK versions
+10. Check our [latest news](https://github.com/starcitizen-lug/information-howtos/wiki#news) for important updates. Especially Nvidia gpu driver issues, necessary workarounds, and currently recommended runner/DXVK versions.
 11. Run the launcher again and start the game. See you in the 'verse!
 
 ## Video Guide
 Video guides of the above are available for [AMD](https://www.youtube.com/watch?v=cHGtwIH5ocI) and [Nvidia](https://www.youtube.com/watch?v=QVVPv12RGtk) by Grumpy
 
 ## Important Information
-> Questions or Problems? Ask for help in one of our [social channels](https://github.com/starcitizen-lug/information-howtos/wiki#welcome-space-penguins)!
+> Questions or Problems? Check our [Common Issues and Solutions](https://github.com/starcitizen-lug/information-howtos/wiki/Common-Issues-and-Solutions) or ask for help in one of our [social channels](https://github.com/starcitizen-lug/information-howtos/wiki#welcome-space-penguins)!
 
 > On first launch, the game will stutter with low FPS while shaders are compiled and caches are filled. As you run/fly around and travel to different places, performance will increase.
 > This can also occur after updating Star Citizen, your graphics driver, Wine, or DXVK.

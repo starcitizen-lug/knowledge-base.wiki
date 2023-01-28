@@ -34,7 +34,7 @@ This wiki is a collection of information on how to run Star Citizen on Linux, as
 
 > (Jan 27, 2023) **New game installs**
 > - Fresh installs of the game will fail to create needed directories. Until we can resolve this in the Lutris installer, manually run the following command to create the necessary directory structure for both the LIVE and PTU environments. Adjust the wine prefix path if installing to a non-default location:  
-> `mkdir -p "/home/$USER/Games/star-citizen/drive_c/Program Files/Roberts Space Industries/StarCitizen/"{LIVE,PTU}`
+> ```mkdir -p "/home/$USER/Games/star-citizen/drive_c/Program Files/Roberts Space Industries/StarCitizen/"{LIVE,PTU}```
 
 > (Jan 22, 2023) **Game install hangs**
 > - Some Penguins are reporting hangs during installation. In Lutris, setting `Prefer system libraries` to `Off` globally before installation fixes the problem. After installation, this can be reset and configured only for Star Citizen if desired.

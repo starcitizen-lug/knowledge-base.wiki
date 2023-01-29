@@ -74,7 +74,7 @@ This applies the workaround globally at the system level by modifying /etc/hosts
 
 _json config method:_
 
-If you prefer not to apply the workaround globally, a json file can be modified each time the game starts:
+If you prefer not to apply the workaround globally, a json file can be modified each time the game starts. Launcher updates/verifies will revert this change. Close and re-launch the game to re-apply it.
 * In Lutris, navigate to `Right click the game->Configure->System Options->Pre-launch script`
 * Add the following:
 ```

@@ -20,12 +20,17 @@ This wiki is a collection of information on how to run Star Citizen on Linux, as
 **Game Updates**
 
 > (Jan 24, 2023) **RSI Launcher v1.6.2**  
-> - Special configuration is needed in Lutris. See [CIG's announcement in Spectrum](https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/upcoming-launcher-update-for-linux-users/5693728  )
+>
+> Special configuration is needed in Lutris. See [CIG's announcement in Spectrum](https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/upcoming-launcher-update-for-linux-users/5693728  )
+>
+> **Solution 1:**
 > - **After the launcher updates,** all Penguins must configure the following:
 >   - `Right click the game->Configure->Game options` add `--no-sandbox` to the Arguments
 >   - In `System options`, make sure Advanced options is on then enable `CLI mode`
 > - Explanation: CLI mode is required is because they're opening a raw communication socket with the underlying TTY for debug messages. The libuv method fails if the game hasn't been launched as a command line application and that TTY doesn't exist, resulting in a javascript error
-> - **If this does not fix the problem**, try installing the latest GloriousEggroll runner, available in our Helper
+>
+> **Solution 2:**
+> - **If this does not fix the problem**, revert the above changes and install the latest GloriousEggroll runner, available in our Helper
 
 > (Dec 23, 2022) **3.18 PTU**  
 > - The 3.18 update may cause mouse issues for some people using Wayland. Using Gamescope with the game is a workaround, and can be easily enabled through Lutris or manually.

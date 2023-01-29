@@ -29,9 +29,11 @@ script:
 ```
 
 ## Automatically Disable/Re-Enable Mouse Acceleration
-Lutris can automatically toggle on/off a flat mouse acceleration profile with the following configuration
+Lutris can automatically toggle on/off a flat mouse acceleration profile with the following configuration.
 
-Configure the game within Lutris and go to `System options`. Make sure `Show advanced options` is checked. Add the following to the `Pre-launch script` and `Post-exit script` fields:
+Configure the game within Lutris and go to `System options`. Make sure `Show advanced options` is checked.  
+Add the following to the `Pre-launch script` and `Post-exit script` fields.  
+Alternatively, see below for a sample script file that incorporates this and other pre-launch tweaks.
 
 **Gnome**
 
@@ -75,8 +77,8 @@ This applies the workaround globally at the system level by modifying /etc/hosts
 _json config method:_
 
 If you prefer not to apply the workaround globally, a json file can be modified each time the game starts. Launcher updates/verifies will revert this change. Close and re-launch the game to re-apply it.
-* In Lutris, navigate to `Right click the game->Configure->System Options->Pre-launch script`
-* Add the following:
+* In Lutris, navigate to `Right click the game->Configure->System Options->Pre-launch script`. Make sure `Show advanced options` is checked.
+* Add the following. Alternatively, see below for a sample script file that incorporates this and other pre-launch tweaks.
 ```
 /usr/bin/sh -c "sed -i 's|\"productid\":.*|\"productid\": \"linux-eac-workaround\",|' \"$WINEPREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json\""
 ```
@@ -97,6 +99,70 @@ _json config method:_
 * Edit `$WINEPREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json` and modify the value of `productid`, `sandboxid`, `clientid`, or `deploymentid` to any invalid string, ie `linux-eac-workaround`.
 * Delete the following directory:
 `$WINEPREFIX/drive_c/users/$USER/AppData/Roaming/EasyAntiCheat`
+
+
+## Lutris Pre-launch and Post-exit Scripts
+Below are sample pre-launch and post-exit scripts that incorporate the mouse acceleration and EAC settings.json workaround described above.  
+To use them, create `sc-pre-launch.sh` and `sc-post-exit.sh` in your wine prefix then configure Lutris to use them:
+- `Right click the game->Configure->System options` and set `Pre-launch script` to `/path/to/wine/prefix/sc-pre-launch.sh`
+- `Right click the game->Configure->System options` and set `Post-exit script` to `/path/to/wine/prefix/sc-post-exit.sh`
+
+_sc-pre-launch.sh_
+```
+#!/bin/bash
+############################################
+## Lutris pre-launch script for Star Citizen
+############################################
+
+## Disable Mouse Acceleration 
+## https://github.com/starcitizen-lug/information-howtos/wiki/Tips-and-Tricks#automatically-disablere-enable-mouse-acceleration
+
+## GNOME
+#gsettings set org.gnome.desktop.peripherals.mouse accel-profile flat
+
+## KDE
+#kwriteconfig5 --file "kcminputrc" --group "Mouse" --key "XLbInptAccelProfileFlat" true
+
+## End Mouse Acceleration
+
+## EAC Workaround
+EACDIR="$WINEPREFIX/drive_c/users/$USER/AppData/Roaming/EasyAntiCheat"
+GAMEDIR="$WINEPREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen"
+
+## Remove EAC Cache
+if [ -d "$EACDIR" ]; then
+    rm -rf "$EACDIR"
+fi
+
+## Mangle EAC settings.json
+for SCENV in LIVE PTU EPTU; do
+  SETTINGS="$GAMEDIR/$SCENV/EasyAntiCheat/Settings.json"
+  if [ -f "$SETTINGS" ]; then
+    sed -i 's|\"productid\":.*|\"productid\": \"linux-eac-workaround\",|' "$SETTINGS"
+  fi
+done
+
+## End EAC Workaround
+```
+
+_sc-post-exit.sh_
+```
+#!/bin/bash
+###########################################
+## Lutris post-exit script for Star Citizen
+###########################################
+
+## Reset Mouse Acceleration 
+## https://github.com/starcitizen-lug/information-howtos/wiki/Tips-and-Tricks#automatically-disablere-enable-mouse-acceleration
+
+## Gnome
+#gsettings set org.gnome.desktop.peripherals.mouse accel-profile default
+
+## KDE
+#kwriteconfig5 --file "kcminputrc" --group "Mouse" --key "XLbInptAccelProfileFlat" false
+
+## End Mouse Acceleration
+```
 
 
 ## Suggestions for a good gaming experience

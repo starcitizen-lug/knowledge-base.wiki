@@ -78,7 +78,7 @@ If you prefer not to apply the workaround globally, a json file can be modified 
 * In Lutris, navigate to `Right click the game->Configure->System Options->Pre-launch script`
 * Add the following:
 ```
-/usr/bin/sh -c "sed -i 's|\"productid\":.*|\"productid\": \"linux-user\",|' \"$WINEPREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json\""
+/usr/bin/sh -c "sed -i 's|\"productid\":.*|\"productid\": \"linux-eac-workaround\",|' \"$WINEPREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json\""
 ```
 * Enable `Wait for pre-launch script completion`
 * Additional pre-launch script commands can be run using semicolons: `/usr/bin/sh -c "command1; command2; etc"`
@@ -94,7 +94,7 @@ _/etc/hosts method:_
 
 _json config method:_
 
-* Edit `$WINEPREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json` and modify the value of `productid`, `sandboxid`, `clientid`, or `deploymentid` to any invalid string, ie `linux-user`.
+* Edit `$WINEPREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json` and modify the value of `productid`, `sandboxid`, `clientid`, or `deploymentid` to any invalid string, ie `linux-eac-workaround`.
 * Delete the following directory:
 `$WINEPREFIX/drive_c/users/$USER/AppData/Roaming/EasyAntiCheat`
 

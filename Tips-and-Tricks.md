@@ -103,7 +103,7 @@ _json config method:_
 
 ## Lutris Pre-launch and Post-exit Scripts
 Below are sample pre-launch and post-exit scripts that incorporate the mouse acceleration and EAC settings.json workaround described above.  
-To use them, create `sc-pre-launch.sh` and `sc-post-exit.sh` in your wine prefix then configure Lutris to use them:
+To use them, create `sc-pre-launch.sh` and `sc-post-exit.sh` in your wine prefix, uncomment the appropriate mouse acceleration lines based on your desktop environment, then configure Lutris to use them:
 - `Right click the game->Configure->System options` and set `Pre-launch script` to `/path/to/wine/prefix/sc-pre-launch.sh`
 - `Right click the game->Configure->System options` and set `Post-exit script` to `/path/to/wine/prefix/sc-post-exit.sh`
 

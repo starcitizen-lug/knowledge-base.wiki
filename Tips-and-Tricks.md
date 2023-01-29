@@ -33,7 +33,7 @@ Lutris can automatically toggle on/off a flat mouse acceleration profile with th
 
 Configure the game within Lutris and go to `System options`. Make sure `Show advanced options` is checked.  
 Add the following to the `Pre-launch script` and `Post-exit script` fields.  
-Alternatively, see below for a sample script file that incorporates this and other pre-launch tweaks.
+Alternatively, see [below](https://github.com/starcitizen-lug/information-howtos/wiki/Tips-and-Tricks#lutris-pre-launch-and-post-exit-scripts) for a sample script file that incorporates this and other pre-launch tweaks.
 
 **Gnome**
 
@@ -78,7 +78,7 @@ _json config method:_
 
 If you prefer not to apply the workaround globally, a json file can be modified each time the game starts. Launcher updates/verifies will revert this change. Close and re-launch the game to re-apply it.
 * In Lutris, navigate to `Right click the game->Configure->System Options->Pre-launch script`. Make sure `Show advanced options` is checked.
-* Add the following. Alternatively, see below for a sample script file that incorporates this and other pre-launch tweaks.
+* Add the following. Alternatively, see [below](https://github.com/starcitizen-lug/information-howtos/wiki/Tips-and-Tricks#lutris-pre-launch-and-post-exit-scripts) for a sample script file that incorporates this and other pre-launch tweaks.
 ```
 /usr/bin/sh -c "sed -i 's|\"productid\":.*|\"productid\": \"linux-eac-workaround\",|' \"$WINEPREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json\""
 ```

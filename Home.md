@@ -52,7 +52,7 @@ This wiki is a collection of information on how to run Star Citizen on Linux, as
 **Nvidia News**
 
 > (Jan 27, 2023) **Required DXVK version**
-> - DXVK 2.1 may resolve issues Penguins had with previous versions of DXVK
+> - DXVK 2.1 may resolve issues Penguins had with previous versions of DXVK and may perform better without async.
 > - For DXVK 2.0 and prior, Penguins with RTX cards should use [gnusenpai DXVK v1.10.1 or later](https://github.com/gnusenpai/dxvk/releases) to fix the `corrupted size vs. prev_size` error/crash. Can be installed manually or from the LUG helper.
 
 > (Nov 17, 2022) **DXVK 2.0**

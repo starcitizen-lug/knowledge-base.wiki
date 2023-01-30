@@ -5,7 +5,7 @@ In the Lutris `Runner options` tab, enable `AMD FidelityFX Super Resolution` or 
 At the moment, the simplest method to use Opentrack with Star Citizen is to install the Windows version of Opentrack within Lutris then select "Freetrack 2.0 enhanced" as the output. Save the following to a .yml file and use the Lutris option `Install from a local install script`
 
 **Important**: Make sure `game_slug` matches your Star Citizen install in Lutris. `Right click the game->Configure` and look at the `Identifier` field.
-```
+```yml
 name: "Opentrack for Star Citizen"
 game_slug: star-citizen
 version: Opentrack v2022.3.2
@@ -79,7 +79,7 @@ _json config method:_
 If you prefer not to apply the workaround globally, a json file can be modified each time the game starts. Launcher updates/verifies will revert this change. Close and re-launch the game to re-apply it.
 * In Lutris, navigate to `Right click the game->Configure->System Options->Pre-launch script`. Make sure `Show advanced options` is checked.
 * Add the following. Alternatively, see [below](https://github.com/starcitizen-lug/information-howtos/wiki/Tips-and-Tricks#lutris-pre-launch-and-post-exit-scripts) for a sample script file that incorporates this and other pre-launch tweaks.
-```
+```sh
 /usr/bin/sh -c "sed -i 's|\"productid\":.*|\"productid\": \"linux-eac-workaround\",|' \"$WINEPREFIX/drive_c/Program Files/Roberts Space Industries/StarCitizen/LIVE/EasyAntiCheat/Settings.json\""
 ```
 * Enable `Wait for pre-launch script completion`
@@ -109,7 +109,7 @@ To use them, create `sc-pre-launch.sh` and `sc-post-exit.sh` in your wine prefix
 - Enable `Wait for pre-launch script completion`
 
 _sc-pre-launch.sh_
-```
+```bash
 #!/bin/bash
 ############################################
 ## Lutris pre-launch script for Star Citizen
@@ -147,7 +147,7 @@ done
 ```
 
 _sc-post-exit.sh_
-```
+```bash
 #!/bin/bash
 ###########################################
 ## Lutris post-exit script for Star Citizen

@@ -1,6 +1,6 @@
 ## Prerequisites
 1. Install wine-staging (or just the dependencies) on your system following this guide: https://www.gloriouseggroll.tv/how-to-get-out-of-wine-dependency-hell/
-2. Install Lutris **v0.5.10.1** or newer: https://lutris.net/downloads/
+2. Install Lutris **v0.5.10.1** or newer: https://lutris.net/downloads/ and launch it to trigger its automatic winetricks dependency download.
 3. In Lutris' `Preferences->Global options`, `Prefer system libraries` may have to be toggled to either `Off` or `On` depending on your system. Start with `Off`. If you get library version errors during installation, try `On`. After installation is successful, this may be reset and configured on a per-game basis if desired.
 
 ## Installation Steps

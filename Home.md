@@ -27,7 +27,6 @@ This wiki is a collection of information on how to run Star Citizen on Linux, as
 > - **After the launcher updates,** all Penguins must configure the following:
 >   - `Right click the game->Configure->Game options` add `--no-sandbox` to the Arguments
 >   - In `System options`, make sure Advanced options is on then enable `CLI mode`
-> - Explanation: CLI mode is required is because they're opening a raw communication socket with the underlying TTY for debug messages. The libuv method fails if the game hasn't been launched as a command line application and that TTY doesn't exist, resulting in a javascript error
 >
 > **Solution 2:**
 > - **If this does not fix the problem**, revert the above changes and install the latest GloriousEggroll runner, available in our Helper

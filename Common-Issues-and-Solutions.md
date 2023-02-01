@@ -14,6 +14,9 @@
 
 # > Install & Launch Problems
 
+## Error: *utf-8 codec can't decode byte 0x_ in position ___: invalid continuation byte*
+Re-check your EAC workaround. Our [Helper](https://github.com/starcitizen-lug/lug-helper) can check it for you, or see the [manual instructions](https://github.com/starcitizen-lug/information-howtos/wiki/Tips-and-Tricks#easy-anti-cheat-workaround) on our wiki.
+
 ## Install button does nothing when trying to install Star Citizen, or Launch Game gets stuck at "launching..."
 Launching Lutris in debug mode (`lutris -d`) will show a `KeyError: 'contentstatsid'` error.
 

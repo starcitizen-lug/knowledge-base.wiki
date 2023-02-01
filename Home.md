@@ -19,7 +19,7 @@ This wiki is a collection of information on how to run Star Citizen on Linux, as
 
 **Game Updates**
 
-> (Jan 24, 2023) **RSI Launcher v1.6.2**  
+> (Jan 27, 2023) **RSI Launcher v1.6.2**  
 >
 > Special configuration is needed in Lutris. See [CIG's announcement in Spectrum](https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/upcoming-launcher-update-for-linux-users/5693728  )
 >
@@ -31,16 +31,16 @@ This wiki is a collection of information on how to run Star Citizen on Linux, as
 > **Solution 2:**
 > - **If this does not fix the problem**, revert the above changes and install the latest GloriousEggroll runner, available in our Helper
 
-> (Dec 23, 2022) **3.18 PTU**  
-> - The 3.18 update may cause mouse issues for some people using Wayland. Using Gamescope with the game is a workaround, and can be easily enabled through Lutris or manually.
-
-**General News**
-
 > (Jan 27, 2023) **New game installs**
 > - Fresh installs of the game will fail to create needed directories. Until we can resolve this in the Lutris installer, manually run the following command to create the necessary directory structure for both the LIVE and PTU environments. Adjust the wine prefix path if installing to a non-default location:  
 > ```
 > mkdir -p "/home/$USER/Games/star-citizen/drive_c/Program Files/Roberts Space Industries/StarCitizen/"{LIVE,PTU}
 > ```
+
+> (Dec 23, 2022) **3.18 PTU**  
+> - The 3.18 update may cause mouse issues for some people using Wayland. Using Gamescope with the game is a workaround, and can be easily enabled through Lutris or manually.
+
+**General News**
 
 > (Jan 22, 2023) **Game install hangs**
 > - Some Penguins are reporting hangs during installation. In Lutris, setting `Prefer system libraries` to `Off` globally before installation fixes the problem. After installation, this can be reset and configured only for Star Citizen if desired.

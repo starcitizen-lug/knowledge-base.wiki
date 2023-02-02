@@ -85,6 +85,11 @@ Nvidia users, check our [news](https://github.com/starcitizen-lug/information-ho
 DXVK installation instructions are available on our wiki [here](https://github.com/starcitizen-lug/information-howtos/wiki/Performance-Tuning#dxvk-async).
 
 
+## Semi-transparent lines everywhere, possibly random crashing
+![](https://media.discordapp.net/attachments/608349808956276737/1070664567425871960/SC_Lines.jpg)
+DXVK is likely disabled in Lutris, or your game shader cache needs to be cleared. Our [Helper](https://github.com/starcitizen-lug/lug-helper) can quickly clear your game shaders.
+
+
 ## Black or flickering window, possible errors 15006 or 30007
 Check for larger resolutions and scaling settings.  See this support article:
 

@@ -21,7 +21,7 @@ This wiki is a collection of information on how to run Star Citizen on Linux, as
 
 > (Jan 27, 2023) **RSI Launcher v1.6.2**  
 >
-> Special configuration is needed in Lutris. See [CIG's announcement in Spectrum](https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/upcoming-launcher-update-for-linux-users/5693728  )
+> Special configuration is needed in Lutris or you will receive a java error. See [CIG's announcement in Spectrum](https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/upcoming-launcher-update-for-linux-users/5693728  )
 >
 > **Solution 1:**
 > - **After the launcher updates,** all Penguins must configure the following:

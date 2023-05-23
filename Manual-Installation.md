@@ -61,3 +61,18 @@ If you have trouble installing recent Wine versions on a Debian-based distro due
 ## EAC Workaround
 
 See the Manual Configuration instructions on our EAC wiki page [here](https://github.com/starcitizen-lug/knowledge-base/wiki/Tips-and-Tricks#easy-anti-cheat-workaround).
+
+## Starting the game
+
+One easy way to start the game and pass all variables you want, is using a simple start script.
+An example is provided [here](https://pastebin.com/RxaVj5cs) .
+
+You need to place that script either in `/usr/local/bin/sc-starter.sh` or at any location you want.
+Make sure, the script is executable by doing a `chmod +x sc-starter.sh` !
+Then edit the path`s in your new SC start script according to your location of the gamefiles.
+
+Your next and final step is, to create a desktop icon to start the script.
+How to do that, depends on the desktop environment you use.
+[Here is an example, how to create such a desktop link](https://stackoverflow.com/questions/35960160/creating-a-desktop-shortcut-for-a-shell-script) .
+
+Now have fun, loading all the turf with a simple icon on your table :)

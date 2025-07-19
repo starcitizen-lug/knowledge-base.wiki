@@ -30,7 +30,7 @@ If you're new to Linux, we recommend avoiding immutable distros such as Bazzite,
 
 
 ## Recommended Runners
-- Wine 9.4 to 10.0 from your package manager
+- Wine 9.4 to 10.0 from your package manager or any runner source
 - [Mactan](https://github.com/mactan-sc/mactan-sc-wine/releases)
   - Managed by the LUG Helper
   - TKG builds with LUG community patches

@@ -3,4 +3,4 @@
 ## https://wiki.starcitizen-lug.org/
 It features an improved layout, full search capability, and more!
 
-Issue reports and pull requests are still welcome on this repo.
+This repo still contains the wiki source pages so please continue opening issue reports and pull requests here. Thanks!
